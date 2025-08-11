@@ -99,7 +99,7 @@ my-ecommerce-app/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/my-ecommerce-app.git
+   git clone https://github.com/Saif2841/my-ecommerce-app.git
    cd my-ecommerce-app
    ```
 
